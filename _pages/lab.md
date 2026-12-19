@@ -84,11 +84,13 @@ author_profile: true
 
 ## Past Ph.D. Students
 
-- [Trevor Stalnaker](https://www.twstalnaker.com/){:target="_blank"} (2021 – 2026), **Dissertation**: Towards Effective Supply Chain Management for Software Systems (PDF: TBA), **First position after graduation**: Assistant Professor, Department of Computer Science, Washington & Lee University, Lexington, VA
+- [Trevor Stalnaker](https://www.twstalnaker.com/){:target="_blank"} (2021 – 2026), **Dissertation**: Towards Effective Supply Chain Management for Software Systems ([PhD dissertation](/files/theses/2026-Trevor-PHD-Supply-Chain.pdf), [MS thesis](/files/theses/2023-Trevor-MS-SBOMs.pdf)), **First position after graduation**: Assistant Professor, Department of Computer Science, Washington & Lee University, Lexington, VA
 
-- [Yang Song](https://ysong10.github.io/){:target="_blank"} (2020 – 2024), **Dissertation**: Automated Bug Report Management to Enhance Software Development, **First position after graduation**: Co-founder at AiMoray
+- [Yang Song](https://ysong10.github.io/){:target="_blank"} (2020 – 2024), **Dissertation**: Automated Bug Report Management to Enhance Software Development ([PDF](/files/theses/2024-Yang-PHD-Bug-Management.pdf)), **First position after graduation**: Co-founder at AiMoray
 
 ## Past Master Students
+
+- [Nathan Wintersgill](https://www.linkedin.com/in/nathan-wintersgill/){:target="_blank"} (2021 – 2024), **MS Thesis**: Exploring Software Licensing Issues Faced by Legal Practitioners ([PDF](/files/theses/2023-Nathan-MS-Licensing.pdf))
 
 - Grant Enderson (2023 – 2024), **Research project**: AI-Assisted Generation of Software Bills of Materials for Python Projects, **First position after graduation**: software engineer intern at Radix Health
 
