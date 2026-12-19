@@ -50,6 +50,10 @@ q-se25:
     acronym:  Q-SE'25
     name: "Proceedings of the 6th International Workshop on Quantum Software Engineering"
     url: https://conf.researchr.org/home/icse-2025/q-se-2025
+icse27:
+    acronym: ICSE'27
+    name: "Proceedings of the 49th IEEE/ACM International Conference on Software Engineering"
+    url: https://conf.researchr.org/home/icse-2027
 icse25:
     acronym: ICSE'25
     name: "Proceedings of the 47th IEEE/ACM International Conference on Software Engineering"

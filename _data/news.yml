@@ -1,4 +1,10 @@
 main:
+  - date: "Dec 2026"
+    text: "Paper on Functional Test Oracle Engineering accepted at [ICSE'27](https://conf.researchr.org/home/icse-2027)! Congrats [Mehedi](/lab/) and the team!"
+
+  - date: "Dec 2026"
+    text: "Paper on Generative AI in SE education accepted at [ICSE'27 SEET](https://conf.researchr.org/home/icse-2027)! Congrats [Nathan, Trevor,](/lab/) and the team!"
+
   - date: "Sep 2026"
     text: "New paper accepted on Automated Identification of Software Data Constraints at the [Requirements Engineering](https://link.springer.com/journal/766) journal. Congrats to all authors!"
 
